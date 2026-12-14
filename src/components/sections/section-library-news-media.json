@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_sections_section_library_news_medias",
+  "info": {
+    "displayName": "Section: Library News/Media",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "blocks": {
+      "type": "component",
+      "repeatable": true,
+      "component": "molecules.video-news-post"
+    },
+    "titleStickyPanel": {
+      "type": "string"
+    },
+    "hideInPanel": {
+      "type": "boolean",
+      "default": false
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

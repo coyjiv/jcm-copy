@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_signal_with_quotes",
+  "info": {
+    "displayName": "Signal card"
+  },
+  "options": {},
+  "attributes": {
+    "signal": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::signal.signal"
+    },
+    "signalQuote": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::signal-quote.signal-quote",
+      "visible": false
+    }
+  },
+  "config": {}
+}

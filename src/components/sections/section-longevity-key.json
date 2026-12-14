@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_sections_section_longevity_keys",
+  "info": {
+    "displayName": "Section: Longevity Key",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "cardsHeadline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    },
+    "cards": {
+      "displayName": "Flip Card",
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.flip-card",
+      "max": 4
+    },
+    "menuAttachment": {
+      "type": "component",
+      "repeatable": false,
+      "component": "li.menu-attachment"
+    },
+    "headline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

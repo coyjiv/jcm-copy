@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_shared_content_block_medias",
+  "info": {
+    "displayName": "Content/Media",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "media": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "videos"
+      ]
+    },
+    "title": {
+      "type": "text"
+    },
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "reverse": {
+      "type": "boolean"
+    },
+    "enlargedMedia": {
+      "type": "boolean"
+    },
+    "enlargedTitle": {
+      "type": "boolean"
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    },
+    "decoration": {
+      "type": "enumeration",
+      "enum": [
+        "White paper"
+      ]
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

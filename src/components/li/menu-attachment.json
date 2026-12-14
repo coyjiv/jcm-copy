@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_li_menu_attachments",
+  "info": {
+    "displayName": "Menu Attachment",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    }
+  }
+}

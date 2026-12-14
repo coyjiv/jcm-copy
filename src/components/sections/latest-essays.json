@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_sections_latest_essays",
+  "info": {
+    "displayName": "Latest essays"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "post": {
+      "type": "component",
+      "component": "shared.post",
+      "repeatable": true,
+      "min": 4,
+      "max": 4
+    }
+  },
+  "config": {}
+}

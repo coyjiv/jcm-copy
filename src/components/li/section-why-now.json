@@ -1,0 +1,68 @@
+{
+  "collectionName": "components_li_section_why_nows",
+  "info": {
+    "displayName": "Section: Why Now",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "blockquote": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.quote"
+    },
+    "contentMiddle": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "contentLast": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "blockquoteLast": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.quote"
+    },
+    "blocksWithLine": {
+      "type": "component",
+      "repeatable": true,
+      "component": "atoms.title-text",
+      "max": 3
+    },
+    "blocksCircular": {
+      "type": "component",
+      "repeatable": true,
+      "component": "atoms.title-text",
+      "max": 3
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button",
+      "max": 2
+    },
+    "contentBlockFirst": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-text"
+    },
+    "menuAttachment": {
+      "type": "component",
+      "repeatable": false,
+      "component": "li.menu-attachment"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

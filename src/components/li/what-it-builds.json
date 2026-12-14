@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_li_what_it_builds",
+  "info": {
+    "displayName": "What It Builds",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "headline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    },
+    "contentAboveCards": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "contentBelowCards": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "cards": {
+      "displayName": "Purple Card",
+      "type": "component",
+      "repeatable": true,
+      "component": "li.purple-card"
+    },
+    "contentAboveLine": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "menuAttachment": {
+      "type": "component",
+      "repeatable": false,
+      "component": "li.menu-attachment"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

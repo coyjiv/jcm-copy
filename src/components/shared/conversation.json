@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_shared_conversations",
+  "info": {
+    "displayName": "conversation"
+  },
+  "options": {},
+  "attributes": {
+    "conversation": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::conversation.conversation"
+    }
+  },
+  "config": {}
+}

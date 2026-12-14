@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_sections_editor_s_picks",
+  "info": {
+    "displayName": "Editor's Pick"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "post": {
+      "type": "component",
+      "component": "shared.post",
+      "repeatable": true,
+      "min": 3,
+      "max": 3
+    }
+  },
+  "config": {}
+}

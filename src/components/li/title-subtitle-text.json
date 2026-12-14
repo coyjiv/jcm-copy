@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_li_title_subtitle_texts",
+  "info": {
+    "displayName": "Title/Subtitle/Text"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    }
+  }
+}

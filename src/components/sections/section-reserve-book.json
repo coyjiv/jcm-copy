@@ -1,0 +1,53 @@
+{
+  "collectionName": "components_sections_section_reserve_books",
+  "info": {
+    "displayName": "Section: reserve book",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "default": "Join the Longevity Revolution"
+    },
+    "description": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "subtitle": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "headline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    },
+    "label": {
+      "type": "string",
+      "default": "Coming Spring 2026"
+    },
+    "menuAttachment": {
+      "type": "component",
+      "repeatable": false,
+      "component": "li.menu-attachment"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

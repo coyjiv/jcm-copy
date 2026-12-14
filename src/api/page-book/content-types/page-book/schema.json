@@ -1,0 +1,56 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_books",
+  "info": {
+    "singularName": "page-book",
+    "pluralName": "page-books",
+    "displayName": "Page: Book",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    },
+    "hero": {
+      "displayName": "Section Book Hero",
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.section-book-hero"
+    },
+    "body": {
+      "type": "dynamiczone",
+      "components": [
+        "shared.headline-block",
+        "shared.subheading",
+        "shared.double-content",
+        "shared.content-block-media",
+        "shared.content-block-quote",
+        "shared.cards-grid",
+        "shared.button-group",
+        "shared.table",
+        "shared.form",
+        "shared.book",
+        "decorations.texts-on-line",
+        "decorations.mandala",
+        "decorations.four-circular-blocks",
+        "decorations.book-inside"
+      ]
+    },
+    "final": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.section-longevity-final"
+    },
+    "contentProtectionBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.content-protection-banner"
+    }
+  }
+}

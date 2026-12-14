@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_shared_content_block_forms",
+  "info": {
+    "displayName": "ContentBlockForm",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Sign up for updates"
+    },
+    "buttonLabel": {
+      "type": "string",
+      "default": "Sign Up"
+    },
+    "successMessage": {
+      "type": "text",
+      "default": "Thank you for subscribing!"
+    },
+    "roleDropdown": {
+      "displayName": "Dropdown",
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.dropdown"
+    }
+  }
+}

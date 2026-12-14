@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_shared_whitepaper_dropdowns",
+  "info": {
+    "displayName": "Whitepaper Dropdown"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    }
+  }
+}

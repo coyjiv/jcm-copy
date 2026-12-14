@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_li_where_it_lives",
+  "info": {
+    "displayName": "Where It Lives",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "headline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    },
+    "contentWithMedia": {
+      "type": "component",
+      "repeatable": true,
+      "component": "atoms.image-ck-editor"
+    },
+    "accordion": {
+      "type": "component",
+      "repeatable": true,
+      "component": "atoms.accordion-row"
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.button"
+    },
+    "menuAttachment": {
+      "type": "component",
+      "repeatable": false,
+      "component": "li.menu-attachment"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

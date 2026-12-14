@@ -1,0 +1,46 @@
+{
+  "name": "strapi-plugin-netlify-deployments",
+  "version": "2.0.2",
+  "description": "Strapi v4 plugin to trigger and monitor a deployment on Netlify",
+  "repository": "https://github.com/jclusso/strapi-plugin-netlify-deployments.git",
+  "author": "Jarrett Lusso <jclusso@gmail.com>",
+  "license": "MIT",
+  "strapi": {
+    "name": "netlify-deployments",
+    "displayName": "Netlify Deployments",
+    "description": "Plugin to trigger the deploy of a website hosted on Netlify.",
+    "kind": "plugin"
+  },
+  "maintainers": [
+    {
+      "name": "Jarrett Lusso",
+      "email": "jclusso@gmail.com"
+    }
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": ">=18.x.x <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "@strapi/strapi": "^5.0.0",
+    "@strapi/design-system": "^2.0.0",
+    "axios": "^1.7.0",
+    "react-intl": "^6.0.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "strapi-v5",
+    "plugin",
+    "netlify"
+  ]
+}

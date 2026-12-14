@@ -1,0 +1,101 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_longevity_intelligences",
+  "info": {
+    "singularName": "page-longevity-intelligence",
+    "pluralName": "page-longevity-intelligences",
+    "displayName": "Page: Longevity Intelligence",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    },
+    "intro": {
+      "displayName": "Section: Longevity intro",
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.section-longevity-intro"
+    },
+    "longevityKey": {
+      "displayName": "Section: Longevity Key",
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.section-longevity-key"
+    },
+    "reserveBook": {
+      "displayName": "Section: reserve book",
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.section-reserve-book"
+    },
+    "final": {
+      "displayName": "Section: Longevity final",
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.section-longevity-final"
+    },
+    "popupCommunity": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.popup"
+    },
+    "popupReserve": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.popup"
+    },
+    "contentProtectionBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.content-protection-banner"
+    },
+    "articleIntro": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.headline-block"
+    },
+    "whyNowSection": {
+      "displayName": "Section: Why Now",
+      "type": "component",
+      "repeatable": false,
+      "component": "li.section-why-now"
+    },
+    "whatIsLI": {
+      "displayName": "What is LI",
+      "type": "component",
+      "repeatable": false,
+      "component": "li.what-is-li"
+    },
+    "whatItBuilds": {
+      "displayName": "What It Builds",
+      "type": "component",
+      "repeatable": false,
+      "component": "li.what-it-builds"
+    },
+    "whereItLives": {
+      "displayName": "Where It Lives",
+      "type": "component",
+      "repeatable": false,
+      "component": "li.where-it-lives"
+    },
+    "LIModel": {
+      "displayName": "LI Model",
+      "type": "component",
+      "repeatable": false,
+      "component": "li.li-model"
+    },
+    "impactAndVision": {
+      "displayName": "Impact and Vision",
+      "type": "component",
+      "repeatable": false,
+      "component": "li.impact-and-vision"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_shared_double_contents",
+  "info": {
+    "displayName": "Double content",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "contentLeft": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "contentRight": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "leftTitle": {
+      "type": "text"
+    },
+    "rightTitle": {
+      "type": "text"
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

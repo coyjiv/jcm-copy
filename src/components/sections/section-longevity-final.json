@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_sections_section_longevity_finals",
+  "info": {
+    "displayName": "Section: Longevity final",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Your Ticket to the Future"
+    },
+    "subtitle": {
+      "type": "text",
+      "default": "We’re offering a limited number of VIP tickets to the Longevity Intelligence launch party!"
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    },
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

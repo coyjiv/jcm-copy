@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_sections_section_marquee_lines",
+  "info": {
+    "displayName": "Section: Marquee line",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "default": "A conversation with Jasmina: an intimate chat on science, sports, investing,  and the art of transformation."
+    },
+    "show_line": {
+      "type": "boolean",
+      "default": true
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

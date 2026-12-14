@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_sections_section_lq_tools",
+  "info": {
+    "displayName": "Section: LQ Tools",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "required": true,
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "card": {
+      "displayName": "Card",
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.card"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

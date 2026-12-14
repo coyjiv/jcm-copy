@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_li_what_is_lis",
+  "info": {
+    "displayName": "What is LI",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "headline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    },
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "titleSecond": {
+      "type": "text"
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button",
+      "max": 2
+    },
+    "threeBlocks": {
+      "displayName": "Title/Textarea",
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.title-textarea",
+      "max": 3
+    },
+    "fourBlocks": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.title-textarea",
+      "max": 4
+    },
+    "menuAttachment": {
+      "type": "component",
+      "repeatable": false,
+      "component": "li.menu-attachment"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

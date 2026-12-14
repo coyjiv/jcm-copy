@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "post_quotes",
+  "info": {
+    "singularName": "signal-quote",
+    "pluralName": "signal-quotes",
+    "displayName": "Signal quotes"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "content-manager": { "visible": false },
+    "content-type-builder": { "visible": false }
+  },
+  "attributes": {
+    "quote": {
+      "type": "component",
+      "component": "molecules.quote",
+      "repeatable": false
+    },
+    "author": {
+      "type": "component",
+      "component": "atoms.atoms-icon-text",
+      "repeatable": false
+    }
+  }
+}

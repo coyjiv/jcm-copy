@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_shared_content_protection_banners",
+  "info": {
+    "displayName": "Protection Banner",
+    "icon": "shield",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "default": "© 2025 Website, Images, Graphics, Concepts Protected by Instant IP"
+    },
+    "qrCode": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "link": {
+      "type": "string"
+    },
+    "hide": {
+      "type": "boolean"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

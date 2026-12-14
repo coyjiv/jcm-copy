@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_li_impact_and_visions",
+  "info": {
+    "displayName": "Impact and Vision",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "headline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    },
+    "blockquote": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.quote"
+    },
+    "cards": {
+      "type": "component",
+      "repeatable": true,
+      "component": "atoms.image-title-content-button"
+    },
+    "menuAttachment": {
+      "type": "component",
+      "repeatable": false,
+      "component": "li.menu-attachment"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

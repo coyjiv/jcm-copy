@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_decorations_four_circular_blocks",
+  "info": {
+    "displayName": "Four circular blocks"
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "decorations.mandala-item"
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    }
+  }
+}

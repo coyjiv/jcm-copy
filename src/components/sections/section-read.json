@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_sections_section_reads",
+  "info": {
+    "displayName": "Blog Read"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "menuAttachment": {
+      "type": "component",
+      "component": "li.menu-attachment",
+      "repeatable": false
+    },
+    "featured": {
+      "type": "component",
+      "component": "sections.featured",
+      "repeatable": false
+    },
+    "editorsPick": {
+      "type": "component",
+      "component": "sections.editor-s-pick",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

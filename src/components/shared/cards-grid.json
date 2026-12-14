@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_shared_cards_grids",
+  "info": {
+    "displayName": "Cards Grid",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "Large/Medium",
+        "Double Column",
+        "All Small",
+        "Mixed"
+      ]
+    },
+    "cards": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.cards-grid-item"
+    },
+    "notes": {
+      "type": "text"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

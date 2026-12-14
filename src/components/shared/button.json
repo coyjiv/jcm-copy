@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_shared_buttons",
+  "info": {
+    "displayName": "Button",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "styleAsLink": {
+      "type": "boolean",
+      "default": false
+    },
+    "whitepaperForm": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

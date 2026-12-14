@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "editorial_types",
+  "info": {
+    "singularName": "editorial-type",
+    "pluralName": "editorial-types",
+    "displayName": "Editorial types"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "order": {
+      "type": "integer"
+    },
+    "posts": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::posts.posts",
+      "inversedBy": "editorial_types"
+    }
+  }
+}

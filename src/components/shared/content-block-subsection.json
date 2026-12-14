@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_content_block_subsections",
+  "info": {
+    "displayName": "ContentBlockSubsection"
+  },
+  "options": {},
+  "attributes": {
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "atoms.read-more"
+    }
+  }
+}

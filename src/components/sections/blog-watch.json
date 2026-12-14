@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_sections_blog_watches",
+  "info": {
+    "displayName": "Blog Watch"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "menuAttachment": {
+      "type": "component",
+      "component": "li.menu-attachment",
+      "repeatable": false
+    },
+    "conversations": {
+      "type": "component",
+      "component": "sections.conversations",
+      "repeatable": false
+    },
+    "senescence": {
+      "type": "component",
+      "component": "sections.senescence-series",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

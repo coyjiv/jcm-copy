@@ -1,0 +1,59 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_lq_labs",
+  "info": {
+    "singularName": "page-lq-lab",
+    "pluralName": "page-lq-labs",
+    "displayName": "Page: LQ Lab",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "isEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    },
+    "body": {
+      "type": "dynamiczone",
+      "components": [
+        "shared.headline-block",
+        "shared.subheading",
+        "shared.double-content",
+        "shared.content-block-media",
+        "shared.cards-grid",
+        "shared.table",
+        "shared.form",
+        "shared.content-block-quote",
+        "shared.book",
+        "decorations.mandala",
+        "decorations.four-circular-blocks",
+        "shared.content-capabilities",
+        "decorations.texts-on-line",
+        "sections.section-lq-tools"
+      ]
+    },
+    "final": {
+      "type": "component",
+      "component": "sections.section-longevity-final",
+      "repeatable": false
+    },
+    "hero": {
+      "type": "component",
+      "component": "sections.section-book-hero",
+      "repeatable": false
+    },
+    "contentProtectionBanner": {
+      "type": "component",
+      "component": "shared.content-protection-banner",
+      "repeatable": false
+    }
+  }
+}

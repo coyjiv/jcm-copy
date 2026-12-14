@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_decorations_mandalas",
+  "info": {
+    "displayName": "Mandala",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "displayName": "Mandala item",
+      "type": "component",
+      "repeatable": true,
+      "component": "decorations.mandala-item"
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    },
+    "title": {
+      "type": "text"
+    },
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    }
+  }
+}

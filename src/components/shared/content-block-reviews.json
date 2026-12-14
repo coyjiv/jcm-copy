@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_content_block_reviews",
+  "info": {
+    "displayName": "ContentBlockReviews"
+  },
+  "options": {},
+  "attributes": {
+    "reviews": {
+      "type": "component",
+      "repeatable": true,
+      "component": "molecules.quote"
+    }
+  }
+}

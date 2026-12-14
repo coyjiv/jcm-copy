@@ -1,0 +1,39 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_ip_privacies",
+  "info": {
+    "singularName": "page-ip-privacy",
+    "pluralName": "page-ip-privacies",
+    "displayName": "Page: IP Privacy"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "footer": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.section-longevity-final"
+    }
+  }
+}

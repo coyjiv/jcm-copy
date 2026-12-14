@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "signals",
+  "info": {
+    "singularName": "signal",
+    "pluralName": "signals",
+    "displayName": "Signals"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "sourceUrl": {
+      "type": "string",
+      "required": true,
+      "regex": "^https?://\\S+$"
+    },
+    "publishedDate": {
+      "type": "date"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "quote": {
+      "type": "component",
+      "component": "shared.signal-quote",
+      "repeatable": false
+    },
+    "quoteManaged": {
+      "type": "boolean",
+      "default": false,
+      "visible": false
+    },
+    "editorial_types": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::editorial-type.editorial-type"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_sections_conversations",
+  "info": {
+    "displayName": "Conversations"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "featuredConversation": {
+      "type": "component",
+      "component": "shared.conversation",
+      "repeatable": false
+    },
+    "conversations": {
+      "type": "component",
+      "component": "shared.conversation",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

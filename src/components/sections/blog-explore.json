@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_sections_blog_explores",
+  "info": {
+    "displayName": "Blog Explore"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "menuAttachment": {
+      "type": "component",
+      "component": "li.menu-attachment",
+      "repeatable": false
+    },
+    "signals": {
+      "type": "component",
+      "component": "sections.signals",
+      "repeatable": false
+    },
+    "readersDesk": {
+      "type": "component",
+      "component": "sections.readers-desk",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

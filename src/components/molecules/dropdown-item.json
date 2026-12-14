@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_molecules_dropdown_items",
+  "info": {
+    "displayName": "Dropdown Item"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  }
+}

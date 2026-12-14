@@ -1,0 +1,41 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_blogs",
+  "info": {
+    "singularName": "page-blog",
+    "pluralName": "page-blogs",
+    "displayName": "Page: Blog",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "isEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false,
+      "required": false
+    },
+    "intro": {
+      "type": "component",
+      "component": "sections.blog-intro",
+      "repeatable": false
+    },
+    "slicer": {
+      "type": "dynamiczone",
+      "components": [
+        "sections.section-read",
+        "sections.learn",
+        "sections.blog-explore",
+        "sections.blog-watch",
+        "sections.blog-quote"
+      ]
+    }
+  }
+}

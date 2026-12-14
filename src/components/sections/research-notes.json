@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_sections_research_notes",
+  "info": {
+    "displayName": "Research Notes"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "notes": {
+      "type": "component",
+      "component": "sections.notes",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

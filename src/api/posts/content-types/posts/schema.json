@@ -1,0 +1,90 @@
+{
+  "kind": "collectionType",
+  "collectionName": "postss",
+  "info": {
+    "singularName": "posts",
+    "pluralName": "postss",
+    "displayName": "Posts",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    },
+    "featuredImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "excerpt": {
+      "type": "text"
+    },
+    "categories": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::categories.categories",
+      "mappedBy": "posts"
+    },
+    "date": {
+      "type": "date"
+    },
+    "content": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      }
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "order": {
+      "type": "integer"
+    },
+    "fullScreen": {
+      "type": "boolean",
+      "default": false
+    },
+    "author": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::author.author"
+    },
+    "editorial_types": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::editorial-type.editorial-type",
+      "mappedBy": "posts"
+    },
+    "formats": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::format.format",
+      "mappedBy": "posts"
+    },
+    "topics": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::topic.topic",
+      "mappedBy": "posts"
+    }
+  }
+}

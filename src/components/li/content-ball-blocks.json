@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_li_content_ball_blocks",
+  "info": {
+    "displayName": "Content/Ball/Blocks"
+  },
+  "options": {},
+  "attributes": {
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    }
+  }
+}

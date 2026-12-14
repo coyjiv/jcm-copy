@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_shared_flip_cards",
+  "info": {
+    "displayName": "Flip Card",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "media": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "backSubtitle": {
+      "type": "text"
+    },
+    "backContent": {
+      "type": "text"
+    },
+    "content": {
+      "type": "text"
+    }
+  }
+}

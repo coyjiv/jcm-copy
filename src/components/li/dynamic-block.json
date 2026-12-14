@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_li_dynamic_blocks",
+  "info": {
+    "displayName": "Dynamic Block"
+  },
+  "options": {},
+  "attributes": {
+    "contentLeft": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "contentRight": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    }
+  }
+}

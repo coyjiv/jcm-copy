@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "books",
+  "info": {
+    "singularName": "book",
+    "pluralName": "books",
+    "displayName": "Books",
+    "description": "Book details and optional reviews for Readers’ Desk and the Archive."
+  },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "subtitle": { "type": "string" },
+    "author": { "type": "string", "required": true },
+    "cover": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "featuredIntro": { "type": "text" },
+    "publisher": { "type": "string" },
+    "publicationDate": { "type": "date" },
+    "publicationFormat": { "type": "string" },
+    "pages": { "type": "integer", "min": 1 },
+    "isbn": { "type": "string" },
+    "publisherUrl": { "type": "string", "regex": "^https?://\\S+$" },
+    "reviewStatus": { "type": "enumeration", "enum": ["pending", "published"], "default": "pending", "required": true },
+    "review": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": { "output": "HTML", "preset": "defaultHtml" }
+    },
+    "topics": { "type": "relation", "relation": "manyToMany", "target": "api::topic.topic" }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_sections_readers_desks",
+  "info": { "displayName": "Readers’ Desk" },
+  "attributes": {
+    "visible": { "type": "boolean", "default": true },
+    "title": { "type": "string", "default": "Readers’ Desk" },
+    "description": {
+      "type": "text",
+      "default": "Selected books that deepen the conversation around longevity, technology, and human potential."
+    },
+    "featuredBook": { "type": "relation", "relation": "oneToOne", "target": "api::book.book" }
+  }
+}

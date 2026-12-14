@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_sections_learns",
+  "info": {
+    "displayName": "Blog Perspectives"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "menuAttachment": {
+      "type": "component",
+      "component": "li.menu-attachment",
+      "repeatable": false
+    },
+    "latestEssays": {
+      "type": "component",
+      "component": "sections.latest-essays",
+      "repeatable": false
+    },
+    "byTheNumbers": {
+      "type": "component",
+      "component": "sections.by-the-numbers",
+      "repeatable": false
+    },
+    "researchNotes": {
+      "type": "component",
+      "component": "sections.research-notes",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

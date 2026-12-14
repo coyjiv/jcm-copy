@@ -1,0 +1,55 @@
+{
+  "collectionName": "components_li_li_models",
+  "info": {
+    "displayName": "LI Model",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "headline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    },
+    "contentFirst": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-text"
+    },
+    "headlineSecond": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    },
+    "contentSecond": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-text"
+    },
+    "blockqoute": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.quote"
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    },
+    "cards": {
+      "displayName": "Title/Subtitle/Text",
+      "type": "component",
+      "repeatable": true,
+      "component": "li.title-subtitle-text"
+    },
+    "menuAttachment": {
+      "type": "component",
+      "repeatable": false,
+      "component": "li.menu-attachment"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

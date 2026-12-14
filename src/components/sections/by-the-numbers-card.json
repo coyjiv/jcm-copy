@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_sections_by_the_numbers_cards",
+  "info": {
+    "displayName": "By the Numbers card"
+  },
+  "options": {},
+  "attributes": {
+    "domain": {
+      "type": "enumeration",
+      "enum": ["Biological", "Digital", "Social"],
+      "required": true
+    },
+    "domainLabel": {
+      "type": "string"
+    },
+    "stat": {
+      "type": "string",
+      "required": true
+    },
+    "caption": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "takeawayLabel": {
+      "type": "string",
+      "default": "The takeaway:",
+      "column": {
+        "defaultTo": "The takeaway:"
+      }
+    },
+    "takeaway": {
+      "type": "text"
+    },
+    "source": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

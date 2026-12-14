@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_shared_content_block_quotes",
+  "info": {
+    "displayName": "Blockquote",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "blockquote": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.quote"
+    },
+    "themePurple": {
+      "type": "boolean",
+      "default": false
+    },
+    "buttonGroup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_shared_button_groups",
+  "info": {
+    "displayName": "Buttons group",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    }
+  }
+}

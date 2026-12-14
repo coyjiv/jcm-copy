@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_tables",
+  "info": {
+    "displayName": "Table",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "rows": {
+      "type": "component",
+      "repeatable": true,
+      "component": "atoms.title-text"
+    },
+    "visible": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

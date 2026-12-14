@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_decorations_texts_on_lines",
+  "info": {
+    "displayName": "Texts on line",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "decorations.mandala-item",
+      "max": 5
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "singleType",
+  "collectionName": "global_infos",
+  "info": {
+    "singularName": "global-info",
+    "pluralName": "global-infos",
+    "displayName": "Utils: Global Info",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    },
+    "copyright": {
+      "type": "string",
+      "default": "©Design Education Series® [year_now]"
+    },
+    "contactEmail": {
+      "type": "email",
+      "default": "hello@ayocin.com"
+    },
+    "footerTitle": {
+      "type": "string",
+      "default": "Wanna get in touch?"
+    },
+    "footerDescription": {
+      "type": "text",
+      "default": "Stay connected. Reach out with questions, opportunities, or to learn more about our journey."
+    },
+    "contacts": {
+      "displayName": "Section: Contacts",
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.section-contacts"
+    },
+    "contactTopics": {
+      "displayName": "Contact form topics",
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.contact-topic"
+    },
+    "bookCover": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "whitePaper": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "coverWithShadow": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "whitepaperForm": {
+      "displayName": "Whitepaper Form",
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.whitepaper-form"
+    }
+  }
+}

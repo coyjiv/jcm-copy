@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_contact_topics",
+  "info": {
+    "displayName": "Contact topic"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "key": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

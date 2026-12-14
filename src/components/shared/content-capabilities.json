@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_content_capabilities",
+  "info": {
+    "displayName": "Content/Capabilities"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "capabilities": {
+      "displayName": "Capabilities",
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.capabilities"
+    },
+    "notes": {
+      "type": "text"
+    }
+  }
+}

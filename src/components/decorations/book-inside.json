@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_decorations_book_insides",
+  "info": {
+    "displayName": "Book inside"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "default": "Take a look Inside the Book"
+    },
+    "items": {
+      "displayName": "Book Item",
+      "type": "component",
+      "repeatable": true,
+      "component": "decorations.book-item"
+    }
+  }
+}

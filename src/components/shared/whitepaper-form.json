@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_shared_whitepaper_forms",
+  "info": {
+    "displayName": "Whitepaper Form",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Download the Longevity Intelligence White Paper"
+    },
+    "description": {
+      "type": "text",
+      "default": "A living foundational work and reference for the Longevity Intelligence™ model, integrating multidisciplinary research into a coherent framework, continuously refined through research, critique, and application."
+    },
+    "checkboxLabel": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "dropdown": {
+      "displayName": "Whitepaper Dropdown",
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.whitepaper-dropdown"
+    },
+    "file": {
+      "allowedTypes": [
+        "files"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

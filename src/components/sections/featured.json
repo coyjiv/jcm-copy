@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_sections_featureds",
+  "info": {
+    "displayName": "Featured"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "featuredCaption": {
+      "type": "string"
+    },
+    "post": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::posts.posts"
+    }
+  },
+  "config": {}
+}

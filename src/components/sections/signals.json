@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_sections_signals",
+  "info": {
+    "displayName": "Signals"
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "signalWithQuotes": {
+      "type": "component",
+      "component": "shared.signal-with-quote",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

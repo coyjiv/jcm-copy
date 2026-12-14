@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_atoms_title_ck_editors",
+  "info": {
+    "displayName": "Title/CKEditor",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "textSize": {
+      "type": "enumeration",
+      "enum": [
+        "small",
+        "default",
+        "large"
+      ],
+      "default": "default"
+    },
+    "subtitle": {
+      "type": "text"
+    }
+  }
+}

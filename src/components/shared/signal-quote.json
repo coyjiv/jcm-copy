@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_signal_quotes",
+  "info": { "displayName": "Signal quote" },
+  "attributes": {
+    "quote": { "type": "text", "required": true },
+    "authorType": {
+      "type": "enumeration",
+      "enum": ["Existing author", "Custom author"],
+      "default": "Existing author",
+      "required": true
+    },
+    "author": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::author.author",
+      "conditions": { "visible": { "==": [{ "var": "authorType" }, "Existing author"] } }
+    },
+    "customAuthorName": {
+      "type": "string",
+      "conditions": { "visible": { "==": [{ "var": "authorType" }, "Custom author"] } }
+    },
+    "customAuthorImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "conditions": { "visible": { "==": [{ "var": "authorType" }, "Custom author"] } }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_sections_section_longevity_intros",
+  "info": {
+    "displayName": "Section: Longevity intro",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    },
+    "headline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "atoms.title-ck-editor"
+    }
+  }
+}

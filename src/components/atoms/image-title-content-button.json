@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_atoms_image_title_content_buttons",
+  "info": {
+    "displayName": "Image/Title/Content/Button",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "isVisible": {
+      "type": "boolean",
+      "default": true
+    },
+    "title": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "buttonLink": {
+      "type": "string"
+    },
+    "buttonLabel": {
+      "type": "string"
+    },
+    "page": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::navigation.audience"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_molecules_quotes",
+  "info": {
+    "displayName": "Quote",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "visible": {
+      "type": "boolean",
+      "default": true
+    },
+    "quote": {
+      "type": "text"
+    },
+    "cite": {
+      "type": "string"
+    },
+    "title": {
+      "type": "text"
+    }
+  }
+}
