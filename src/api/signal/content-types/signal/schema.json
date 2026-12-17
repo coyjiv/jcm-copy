@@ -15,6 +15,14 @@
       "type": "string",
       "required": true
     },
+    "topic": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::topic.topic"
+    },
+    "sourceName": {
+      "type": "string"
+    },
     "sourceUrl": {
       "type": "string",
       "required": true,
@@ -23,10 +31,22 @@
     "publishedDate": {
       "type": "date"
     },
+    "articleAuthor": {
+      "type": "string"
+    },
+    "whyItMatters": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
     "logo": {
       "type": "media",
       "multiple": false,
-      "allowedTypes": ["images"]
+      "allowedTypes": [
+        "images"
+      ]
     },
     "quote": {
       "type": "component",

@@ -23,6 +23,10 @@
     "order": {
       "type": "integer"
     },
+    "isSignalTopic": {
+      "type": "boolean",
+      "default": false
+    },
     "posts": {
       "type": "relation",
       "relation": "manyToMany",

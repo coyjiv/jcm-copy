@@ -42,6 +42,17 @@ const placeByTheNumbers = async (strapi) => {
   });
 };
 
+const signalLayouts = {
+  'api::signal.signal': [
+    ['topic'], ['sourceName', 'logo'], ['title'], ['publishedDate', 'articleAuthor'],
+    ['whyItMatters'], ['sourceUrl'], ['quote'], ['editorial_types'],
+  ],
+  'shared.signal-quote': [
+    ['quote'], ['authorType'], ['author'], ['customAuthorName', 'customAuthorImage'],
+    ['credentials', 'initials'],
+  ],
+};
+
 module.exports = async function configureBlogEditor(strapi) {
   await placeByTheNumbers(strapi);
   const service = strapi.plugin('content-manager').service('components');
@@ -60,6 +71,14 @@ module.exports = async function configureBlogEditor(strapi) {
       const metadata = metadatas[field];
       if (Object.entries(values).some(([key, value]) => metadata.edit[key] !== value)) {
         metadatas[field] = { ...metadata, edit: { ...metadata.edit, ...values } };
+        changed = true;
+      }
+    }
+    const layout = signalLayouts[uid];
+    if (layout) {
+      const edit = layout.map(row => row.map(name => ({ name, size: 12 / row.length })));
+      if (JSON.stringify(configuration.layouts.edit) !== JSON.stringify(edit)) {
+        configuration.layouts.edit = edit;
         changed = true;
       }
     }

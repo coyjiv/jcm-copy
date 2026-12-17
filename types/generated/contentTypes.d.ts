@@ -809,6 +809,7 @@ export interface ApiPageAboutPageAbout extends Struct.SingleTypeSchema {
 export interface ApiPageBlogPageBlog extends Struct.SingleTypeSchema {
   collectionName: 'page_blogs';
   info: {
+    description: '';
     displayName: 'Page: Blog';
     pluralName: 'page-blogs';
     singularName: 'page-blog';
@@ -1287,10 +1288,17 @@ export interface ApiSignalQuoteSignalQuote extends Struct.CollectionTypeSchema {
     };
   };
   attributes: {
-    author: Schema.Attribute.Component<'atoms.atoms-icon-text', false>;
+    author: Schema.Attribute.Relation<'manyToOne', 'api::author.author'>;
+    authorType: Schema.Attribute.Enumeration<
+      ['Existing author', 'Custom author']
+    > &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<'Existing author'>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    customAuthorImage: Schema.Attribute.Media<'images'>;
+    customAuthorName: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -1298,7 +1306,7 @@ export interface ApiSignalQuoteSignalQuote extends Struct.CollectionTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
-    quote: Schema.Attribute.Component<'molecules.quote', false>;
+    quote: Schema.Attribute.Text & Schema.Attribute.Required;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1316,6 +1324,7 @@ export interface ApiSignalSignal extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    articleAuthor: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1334,11 +1343,20 @@ export interface ApiSignalSignal extends Struct.CollectionTypeSchema {
     publishedDate: Schema.Attribute.Date;
     quote: Schema.Attribute.Component<'shared.signal-quote', false>;
     quoteManaged: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
+    sourceName: Schema.Attribute.String;
     sourceUrl: Schema.Attribute.String & Schema.Attribute.Required;
     title: Schema.Attribute.String & Schema.Attribute.Required;
+    topic: Schema.Attribute.Relation<'manyToOne', 'api::topic.topic'>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    whyItMatters: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
   };
 }
 
@@ -1356,6 +1374,7 @@ export interface ApiTopicTopic extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    isSignalTopic: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::topic.topic'> &
       Schema.Attribute.Private;

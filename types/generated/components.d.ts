@@ -1930,8 +1930,10 @@ export interface SharedSignalQuote extends Struct.ComponentSchema {
     > &
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<'Existing author'>;
+    credentials: Schema.Attribute.String;
     customAuthorImage: Schema.Attribute.Media<'images'>;
     customAuthorName: Schema.Attribute.String;
+    initials: Schema.Attribute.String;
     quote: Schema.Attribute.Text & Schema.Attribute.Required;
   };
 }

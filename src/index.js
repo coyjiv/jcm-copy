@@ -107,6 +107,12 @@ module.exports = {
     }
 
     try {
+      await require('./utils/seed-signal-topics')(strapi);
+    } catch (error) {
+      strapi.log.warn(`Signal topics could not be seeded: ${error.message}`);
+    }
+
+    try {
       await backfillNavigationAudienceKeys(strapi);
     } catch (error) {
       strapi.log.error(

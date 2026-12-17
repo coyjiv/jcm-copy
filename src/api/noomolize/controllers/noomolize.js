@@ -47,6 +47,8 @@ function cleanContentType(uid, schema) {
 }
 
 function cleanComponent(uid, schema) {
+  const attributes = cleanAttributes(schema.attributes);
+  if (uid === "shared.signal-with-quote") delete attributes.signalQuote;
   const parts = uid.split(".");
   return {
     uid,
@@ -56,7 +58,7 @@ function cleanComponent(uid, schema) {
     pluralName: parts[1] || uid,
     displayName: (schema.info && schema.info.displayName) || parts[1] || uid,
     draftAndPublish: false,
-    attributes: cleanAttributes(schema.attributes),
+    attributes,
   };
 }
 
